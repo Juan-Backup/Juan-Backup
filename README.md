@@ -12,7 +12,7 @@ Cybersecurity / Network Security / Automation / AI
 
 ### TECH STACK
 
-<img src="https://skillicons.dev/icons?i=azure,linux,kubernetes,docker,py,powershell,bash,git,github&theme=dark&perline=9" />
+<img src="https://skillicons.dev/icons?i=azure,linux,kubernetes,docker,git,github,py,java,go,js,powershell,bash&theme=dark&perline=6" />
 
 <br><br>
 
