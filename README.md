@@ -16,12 +16,6 @@ Cybersecurity / Network Security / Automation / AI
 
 <br><br>
 
-### ACTIVITY
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Juan-Backup&bg_color=0D1117&color=DC143C&line=DC143C&point=FFFFFF&hide_border=true&area=true&hide_title=true" />
-
-<br>
-
 ---
 
 ### CAUSA ET EFFECTUS
